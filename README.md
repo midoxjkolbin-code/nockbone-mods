@@ -1,2 +1,17 @@
-# nockbone-mods
-Hostile NPC and Keep Bodies for Nockbone, with a Windows BepInEx IL2CPP installation package.
+# Nockbone Mods
+
+[Скачать готовый архив с BepInEx](https://github.com/midoxjkolbin-code/nockbone-mods/releases/latest)
+
+- **Hostile NPC 1.3.0** добавляет в меню **P** настраиваемых противников. Одежда синхронизируется в мультиплеере.
+- **Keep Bodies 0.3.0** сохраняет тела после возрождения. По сети их можно перетаскивать и наносить им повреждения.
+
+## Установка на Windows x64
+
+1. Закройте Nockbone.
+2. Скачайте `Nockbone_Mods_Windows_x64.zip` из раздела **Assets** последнего релиза.
+3. Распакуйте архив прямо в папку с `Nockbone.exe`. Рядом с ним появятся папки `BepInEx` и `dotnet`.
+4. Запустите игру. Первый запуск может занять несколько минут. BepInEx скачает библиотеки Unity и подготовит файлы для установленной игры.
+
+Сборка предназначена для Nockbone на Unity 6000.6.6f1. Для синхронизации одежды установите её на ПК хоста и клиентов.
+
+Исходные ссылки, патчи и уведомления о лицензиях загрузчика приложены в папке `NockboneModsInfo`.
